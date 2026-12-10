@@ -105,9 +105,9 @@ Install `tiktoken` before the final runs so token counts are exact. Architecture
 ## Status
 
 - [x] Project structure and initial scaffold
-- [ ] Connect real LLM and run the evaluation matrix
-- [ ] Prompt, tool, memory and cost experiments
-- [ ] Report, demo video and contribution matrix
+- [x] Connect real LLM and run the evaluation matrix
+- [x] Prompt, tool, memory and cost experiments
+- [x] Report, demo video and contribution matrix
 
 ## AI assistance disclosure
 
