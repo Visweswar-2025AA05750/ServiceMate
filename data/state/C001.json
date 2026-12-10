@@ -1,0 +1,37 @@
+{
+ "customer_id": "C001",
+ "session_id": "9f227f6a",
+ "session_date": "2026-12-03",
+ "turn": 3,
+ "intent": null,
+ "slots": {},
+ "pending_action": null,
+ "pending_memory": null,
+ "history": [
+  {
+   "role": "user",
+   "text": "(forget request processed)"
+  },
+  {
+   "role": "assistant",
+   "text": "(forget confirmation)"
+  },
+  {
+   "role": "user",
+   "text": "What do you remember about me?"
+  },
+  {
+   "role": "assistant",
+   "text": "Saved preferences: preferred_time=evening. From your booking history: BK-0001 Bath & Brush for Bruno on 2026-12-04 11:00 (active); BK-0004 Bath & Brush for Bruno on 2026-12-02 09:00 (active). I only save preferences after you say yes, and you can ask me to forget any of them."
+  },
+  {
+   "role": "user",
+   "text": "Do I have any bookings?"
+  },
+  {
+   "role": "assistant",
+   "text": "Your upcoming bookings: BK-0001: Bath & Brush for Bruno on 2026-12-04 at 11:00."
+  }
+ ],
+ "summary_of_last_session": ""
+}
