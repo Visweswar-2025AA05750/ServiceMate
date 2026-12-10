@@ -1,0 +1,18 @@
+{
+ "hybrid@2": {
+  "precision": 0.4,
+  "recall": 0.8
+ },
+ "hybrid@3": {
+  "precision": 0.333,
+  "recall": 0.9
+ },
+ "recency@2": {
+  "precision": 0.0,
+  "recall": 0.0
+ },
+ "recency@3": {
+  "precision": 0.067,
+  "recall": 0.2
+ }
+}

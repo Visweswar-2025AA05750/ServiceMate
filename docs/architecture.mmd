@@ -1,0 +1,21 @@
+flowchart LR
+  U[User: CLI<br/>servicemate/cli.py] --> CM[Conversation manager<br/>agent.py ServiceMate.handle_turn / _route]
+  CM -->|yes/no + pending| EX[_execute_pending<br/>no LLM]
+  CM --> LG[lang.py detect / normalize<br/>Hinglish hint]
+  LG --> NLU[understand: LLM call #1<br/>prompts/system_v2 + nlu_few<br/>schema.py validate -> retry -> rules.py fallback]
+  NLU --> R{Router}
+  R -->|greeting, faq, list, availability,<br/>memory_query, forget, preference, out_of_scope| WF[Workflow: direct code / 1 tool call]
+  R -->|book, cancel| PRE[Rule pre-check<br/>tools.validate_booking_args]
+  PRE --> RE[ReAct loop react.py run_react<br/>LLM think -> act -> observe]
+  RE --> T[tools.py safe_call<br/>retry + circuit breaker]
+  WF --> T
+  T --> DB[(SQLite db.py<br/>customers, pets, slots, bookings)]
+  RE -->|mutating call = proposal only| PEND[state.pending_action]
+  PEND -->|user says yes| EX --> T
+  CM <--> ST[(Conversation state<br/>state.py data/state/ID.json)]
+  CM <--> MEM[(Long-term memory<br/>memory.py data/memory/ID.json)]
+  CM --> CTX[context.py history strategy + token budget]
+  CM -.-> LOG[(logger.py JSONL log)]
+  NLU -.-> LOG
+  RE -.-> LOG
+  T -.-> LOG

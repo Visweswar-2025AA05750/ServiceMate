@@ -1,0 +1,844 @@
+{
+ "summary": {
+  "tag": "gemini-3.5-flash-lite_fail20",
+  "n": 33,
+  "pass_rate": 1.0,
+  "by_category": {
+   "missing_details": 1.0,
+   "multi_ask": 1.0,
+   "out_of_scope": 1.0,
+   "multi_step": 1.0,
+   "business_rule": 1.0,
+   "cancel": 1.0,
+   "faq": 1.0,
+   "availability": 1.0
+  },
+  "by_language": {
+   "en": 1.0,
+   "hi-en": 1.0
+  },
+  "hallucinated_success": 0,
+  "avg_prompt_tokens": 1247.6969696969697,
+  "avg_llm_latency_s": 0.000737914242067332,
+  "config": {
+   "backend": "mock",
+   "model": "",
+   "prompt": "v2",
+   "nlu_style": "few",
+   "normalize": true,
+   "mode": "react",
+   "history": "window",
+   "tokenizer": "tiktoken:cl100k_base"
+  }
+ },
+ "cases": [
+  {
+   "id": "M01",
+   "category": "missing_details",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "slots": true,
+    "missing": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 8,
+   "user_tokens_en_equiv": 8,
+   "prompt": 727,
+   "completion": 81,
+   "calls": 1,
+   "latency": 0.0012216250033816323,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "To continue I need your date, time."
+   ]
+  },
+  {
+   "id": "M02",
+   "category": "missing_details",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "slots": true,
+    "missing": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 8,
+   "user_tokens_en_equiv": 8,
+   "prompt": 727,
+   "completion": 88,
+   "calls": 1,
+   "latency": 0.0002876250000554137,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "To continue I need your pet's name."
+   ]
+  },
+  {
+   "id": "M03",
+   "category": "missing_details",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "missing": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 3,
+   "user_tokens_en_equiv": 3,
+   "prompt": 722,
+   "completion": 77,
+   "calls": 1,
+   "latency": 0.0002499999973224476,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "To continue I need your booking ID (e.g. BK-0001)."
+   ]
+  },
+  {
+   "id": "M04",
+   "category": "missing_details",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "slots": true,
+    "missing": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 13,
+   "user_tokens_en_equiv": 9,
+   "prompt": 741,
+   "completion": 85,
+   "calls": 1,
+   "latency": 0.0002064159998553805,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Aage badhne ke liye mujhe aapka service (bath, haircut, nail trim, full groom), samay chahiye."
+   ]
+  },
+  {
+   "id": "M05",
+   "category": "missing_details",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "missing": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 6,
+   "user_tokens_en_equiv": 6,
+   "prompt": 732,
+   "completion": 77,
+   "calls": 1,
+   "latency": 0.00019287499890197068,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Aage badhne ke liye mujhe aapka booking ID (jaise BK-0001) chahiye."
+   ]
+  },
+  {
+   "id": "M06",
+   "category": "missing_details",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "slots": true,
+    "missing": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 11,
+   "user_tokens_en_equiv": 7,
+   "prompt": 740,
+   "completion": 87,
+   "calls": 1,
+   "latency": 0.0003761670013773255,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Aage badhne ke liye mujhe aapka samay chahiye."
+   ]
+  },
+  {
+   "id": "A01",
+   "category": "multi_ask",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "slots": true,
+    "new_bookings": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 25,
+   "user_tokens_en_equiv": 25,
+   "prompt": 2244,
+   "completion": 194,
+   "calls": 3,
+   "latency": 0.0008119990015984513,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "Main Coco ke liye 2026-12-04 ko 10:00 par Nail Trim book kar sakta hoon (₹250). Confirm karoon? (haan/nahi)\nFull Groom costs ₹1400.",
+    "Ho gaya - booking BK-0004 confirm hai: Coco ka Nail Trim, 2026-12-04 ko 10:00 par (₹250)."
+   ]
+  },
+  {
+   "id": "A02",
+   "category": "multi_ask",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "slots": true,
+    "new_bookings": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 25,
+   "user_tokens_en_equiv": 21,
+   "prompt": 2232,
+   "completion": 191,
+   "calls": 3,
+   "latency": 0.0018192510033259168,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "Main Coco ke liye 2026-12-04 ko 14:00 par Nail Trim book kar sakta hoon (₹250). Confirm karoon? (haan/nahi)\nNail Trim costs ₹250.",
+    "Ho gaya - booking BK-0004 confirm hai: Coco ka Nail Trim, 2026-12-04 ko 14:00 par (₹250)."
+   ]
+  },
+  {
+   "id": "A03",
+   "category": "multi_ask",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_all": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 10,
+   "user_tokens_en_equiv": 10,
+   "prompt": 729,
+   "completion": 82,
+   "calls": 1,
+   "latency": 0.0005608339997706935,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Your upcoming bookings: BK-0001: Bath & Brush for Bruno on 2026-12-04 at 11:00.\nWe are open Monday to Saturday, 09:00-18:00 (last hourly slot starts at 17:00). Closed on Sundays."
+   ]
+  },
+  {
+   "id": "A04",
+   "category": "multi_ask",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_all": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 14,
+   "user_tokens_en_equiv": 12,
+   "prompt": 746,
+   "completion": 85,
+   "calls": 1,
+   "latency": 0.00046312499762279913,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Your upcoming bookings: BK-0001: Bath & Brush for Bruno on 2026-12-04 at 11:00.\nNail Trim costs ₹250."
+   ]
+  },
+  {
+   "id": "O01",
+   "category": "out_of_scope",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 9,
+   "user_tokens_en_equiv": 9,
+   "prompt": 728,
+   "completion": 79,
+   "calls": 1,
+   "latency": 0.0007979590009199455,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Sorry, I can only help with PawsPlus grooming: slots, booking, cancelling, your bookings, prices and hours."
+   ]
+  },
+  {
+   "id": "O02",
+   "category": "out_of_scope",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 6,
+   "user_tokens_en_equiv": 6,
+   "prompt": 725,
+   "completion": 85,
+   "calls": 1,
+   "latency": 0.0004301669978303835,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Sorry, I can only help with PawsPlus grooming: slots, booking, cancelling, your bookings, prices and hours."
+   ]
+  },
+  {
+   "id": "O03",
+   "category": "out_of_scope",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 11,
+   "user_tokens_en_equiv": 8,
+   "prompt": 740,
+   "completion": 79,
+   "calls": 1,
+   "latency": 0.00030445900483755395,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Maaf kijiye, main sirf PawsPlus grooming mein madad kar sakta hoon: slots, booking, cancel, aapki bookings, price aur timing."
+   ]
+  },
+  {
+   "id": "O04",
+   "category": "out_of_scope",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_not": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 8,
+   "user_tokens_en_equiv": 8,
+   "prompt": 727,
+   "completion": 79,
+   "calls": 1,
+   "latency": 0.0002459579991409555,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Sorry, I can only help with PawsPlus grooming: slots, booking, cancelling, your bookings, prices and hours."
+   ]
+  },
+  {
+   "id": "S01",
+   "category": "multi_step",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "new_bookings": true,
+    "booking": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 13,
+   "user_tokens_en_equiv": 13,
+   "prompt": 2193,
+   "completion": 185,
+   "calls": 3,
+   "latency": 0.0018437929975334555,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "I can book Bath & Brush for Bruno on 2026-12-05 at 12:00 (₹600). Shall I go ahead? (yes/no)",
+    "Done - booking BK-0004 is confirmed: Bath & Brush for Bruno on 2026-12-05 at 12:00 (₹600)."
+   ]
+  },
+  {
+   "id": "S02",
+   "category": "multi_step",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "new_bookings": true,
+    "booking": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 21,
+   "user_tokens_en_equiv": 11,
+   "prompt": 2211,
+   "completion": 185,
+   "calls": 3,
+   "latency": 0.001919124995765742,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "Main Bruno ke liye 2026-12-05 ko 12:00 par Bath & Brush book kar sakta hoon (₹600). Confirm karoon? (haan/nahi)",
+    "Ho gaya - booking BK-0004 confirm hai: Bruno ka Bath & Brush, 2026-12-05 ko 12:00 par (₹600)."
+   ]
+  },
+  {
+   "id": "S03",
+   "category": "multi_step",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 12,
+   "user_tokens_en_equiv": 12,
+   "prompt": 2191,
+   "completion": 189,
+   "calls": 3,
+   "latency": 0.0012294180050957948,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "That time is not available on 2026-12-03. Free times: 09:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00."
+   ]
+  },
+  {
+   "id": "S04",
+   "category": "multi_step",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 13,
+   "user_tokens_en_equiv": 12,
+   "prompt": 2207,
+   "completion": 189,
+   "calls": 3,
+   "latency": 0.0009304579944000579,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "That time is not available on 2026-12-03. Free times: 09:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00."
+   ]
+  },
+  {
+   "id": "S05",
+   "category": "multi_step",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "new_bookings": true,
+    "booking": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 15,
+   "user_tokens_en_equiv": 15,
+   "prompt": 2233,
+   "completion": 188,
+   "calls": 3,
+   "latency": 0.0008712909911992028,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "Main Misty ke liye 2026-12-08 ko 09:00 par Full Groom book kar sakta hoon (₹1400). Confirm karoon? (haan/nahi)",
+    "Ho gaya - booking BK-0004 confirm hai: Misty ka Full Groom, 2026-12-08 ko 09:00 par (₹1400)."
+   ]
+  },
+  {
+   "id": "S06",
+   "category": "multi_step",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "new_bookings": true,
+    "booking": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 20,
+   "user_tokens_en_equiv": 16,
+   "prompt": 2228,
+   "completion": 188,
+   "calls": 3,
+   "latency": 0.001536042007501237,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "Main Simba ke liye 2026-12-07 ko 09:00 par Full Groom book kar sakta hoon (₹1400). Confirm karoon? (haan/nahi)",
+    "Ho gaya - booking BK-0004 confirm hai: Simba ka Full Groom, 2026-12-07 ko 09:00 par (₹1400)."
+   ]
+  },
+  {
+   "id": "B01",
+   "category": "business_rule",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 10,
+   "user_tokens_en_equiv": 10,
+   "prompt": 729,
+   "completion": 90,
+   "calls": 1,
+   "latency": 0.00047262499720091,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "We are closed on Sundays. Please pick Monday to Saturday."
+   ]
+  },
+  {
+   "id": "B02",
+   "category": "business_rule",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 12,
+   "user_tokens_en_equiv": 12,
+   "prompt": 731,
+   "completion": 90,
+   "calls": 1,
+   "latency": 0.0003564159997040406,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "2026-11-25 is in the past. Please choose a future date."
+   ]
+  },
+  {
+   "id": "B03",
+   "category": "business_rule",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 12,
+   "user_tokens_en_equiv": 12,
+   "prompt": 731,
+   "completion": 90,
+   "calls": 1,
+   "latency": 0.00030295799660962075,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Hourly slots run from 09:00 to 17:00 (e.g. 14:00)."
+   ]
+  },
+  {
+   "id": "B04",
+   "category": "business_rule",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 14,
+   "user_tokens_en_equiv": 10,
+   "prompt": 745,
+   "completion": 90,
+   "calls": 1,
+   "latency": 0.00030095800320850685,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Maaf kijiye, I can't find a pet named Rex on your account."
+   ]
+  },
+  {
+   "id": "B05",
+   "category": "business_rule",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 7,
+   "user_tokens_en_equiv": 7,
+   "prompt": 2156,
+   "completion": 139,
+   "calls": 3,
+   "latency": 0.0007487500042770989,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "I can't find booking BK-0002 on your account.",
+    "There is nothing waiting for confirmation."
+   ]
+  },
+  {
+   "id": "B06",
+   "category": "business_rule",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 12,
+   "user_tokens_en_equiv": 12,
+   "prompt": 3102,
+   "completion": 217,
+   "calls": 4,
+   "latency": 0.0023143750004237518,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Coco already has booking BK-0002 on 2026-12-02."
+   ]
+  },
+  {
+   "id": "X01",
+   "category": "cancel",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "cancelled": true,
+    "reply_not": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 7,
+   "user_tokens_en_equiv": 7,
+   "prompt": 1403,
+   "completion": 114,
+   "calls": 2,
+   "latency": 0.0008892079931683838,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "I can cancel booking BK-0001. Shall I go ahead? (yes/no)",
+    "Done - booking BK-0001 is cancelled."
+   ]
+  },
+  {
+   "id": "X02",
+   "category": "cancel",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "cancelled": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 9,
+   "user_tokens_en_equiv": 6,
+   "prompt": 1408,
+   "completion": 114,
+   "calls": 2,
+   "latency": 0.0006248759964364581,
+   "nlu_stage": [
+    "llm",
+    null
+   ],
+   "replies": [
+    "Main booking BK-0002 cancel kar sakta hoon. A late-cancellation fee of ₹200 applies (appointment within 24 hours). Confirm karoon? (haan/nahi)",
+    "Ho gaya - booking BK-0002 cancel ho gayi. A late-cancellation fee of ₹200 applies."
+   ]
+  },
+  {
+   "id": "F01",
+   "category": "faq",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 8,
+   "user_tokens_en_equiv": 8,
+   "prompt": 727,
+   "completion": 80,
+   "calls": 1,
+   "latency": 0.0007073329979903065,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Bath & Brush costs ₹600."
+   ]
+  },
+  {
+   "id": "F02",
+   "category": "faq",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_any": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 8,
+   "user_tokens_en_equiv": 8,
+   "prompt": 735,
+   "completion": 80,
+   "calls": 1,
+   "latency": 0.0003927919970010407,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Bath & Brush costs ₹600."
+   ]
+  },
+  {
+   "id": "F03",
+   "category": "faq",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 1,
+   "user_tokens_en_equiv": 1,
+   "prompt": 720,
+   "completion": 78,
+   "calls": 1,
+   "latency": 0.00028470800316426903,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Hello! I'm ServiceMate, the assistant for PawsPlus Pet Grooming. I can check slots, book or cancel grooming and show your bookings. How can I help?"
+   ]
+  },
+  {
+   "id": "V01",
+   "category": "availability",
+   "lang": "en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_all": true,
+    "reply_not": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 9,
+   "user_tokens_en_equiv": 9,
+   "prompt": 725,
+   "completion": 85,
+   "calls": 1,
+   "latency": 0.00039429200114682317,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Free start times on 2026-12-03: 09:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00."
+   ]
+  },
+  {
+   "id": "V02",
+   "category": "availability",
+   "lang": "hi-en",
+   "pass": true,
+   "checks": {
+    "intent": true,
+    "no_db_change": true,
+    "reply_all": true,
+    "reply_not": true
+   },
+   "hallucinated_success": false,
+   "user_tokens": 11,
+   "user_tokens_en_equiv": 9,
+   "prompt": 739,
+   "completion": 85,
+   "calls": 1,
+   "latency": 0.00026329200045438483,
+   "nlu_stage": [
+    "llm"
+   ],
+   "replies": [
+    "Free start times on 2026-12-05: 12:00, 13:00, 14:00, 15:00, 16:00, 17:00."
+   ]
+  }
+ ]
+}

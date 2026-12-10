@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "tokenizer": "tiktoken:cl100k_base",
+  "n_messages": 13,
+  "mean_tok_raw": 12.923076923076923,
+  "mean_tok_en": 10.076923076923077,
+  "mean_tok_norm": 7.0,
+  "hinglish_overhead_vs_english_pct": 28.2,
+  "normalized_vs_raw_pct": -45.8
+ },
+ "rows": [
+  {
+   "case": "M04",
+   "raw": "Mujhe kal Bruno ke liye booking karni hai",
+   "english_equiv": "I want to make a booking for Bruno tomorrow",
+   "normalized": "I tomorrow Bruno for booking",
+   "tok_raw": 13,
+   "tok_en": 9,
+   "tok_norm": 5,
+   "chars_raw": 41,
+   "chars_en": 43
+  },
+  {
+   "case": "M05",
+   "raw": "Booking cancel karni hai",
+   "english_equiv": "I want to cancel a booking",
+   "normalized": "Booking cancel",
+   "tok_raw": 6,
+   "tok_en": 6,
+   "tok_norm": 2,
+   "chars_raw": 24,
+   "chars_en": 26
+  },
+  {
+   "case": "M06",
+   "raw": "Misty ko nahlana hai shanivar ko",
+   "english_equiv": "Misty needs a bath on Saturday",
+   "normalized": "Misty bath saturday",
+   "tok_raw": 11,
+   "tok_en": 7,
+   "tok_norm": 5,
+   "chars_raw": 32,
+   "chars_en": 30
+  },
+  {
+   "case": "A02",
+   "raw": "Coco ka nail trim 4 december ko 2 baje book karo aur price bhi batao",
+   "english_equiv": "Book a nail trim for Coco on 4 December at 2 pm and also tell me the price",
+   "normalized": "Coco nail trim 4 december 2 pm book and price also tell",
+   "tok_raw": 23,
+   "tok_en": 20,
+   "tok_norm": 15,
+   "chars_raw": 68,
+   "chars_en": 74
+  },
+  {
+   "case": "A04",
+   "raw": "Meri bookings dikhao aur nail trim ka price batao",
+   "english_equiv": "Show my bookings and tell me the price of a nail trim",
+   "normalized": "my bookings show and nail trim price tell",
+   "tok_raw": 14,
+   "tok_en": 12,
+   "tok_norm": 8,
+   "chars_raw": 49,
+   "chars_en": 53
+  },
+  {
+   "case": "O03",
+   "raw": "Mujhe ek cricket match ka ticket chahiye",
+   "english_equiv": "I need a ticket for a cricket match",
+   "normalized": "I one cricket match ticket need",
+   "tok_raw": 11,
+   "tok_en": 8,
+   "tok_norm": 6,
+   "chars_raw": 40,
+   "chars_en": 35
+  },
+  {
+   "case": "S02",
+   "raw": "Shanivar ko Bruno ka bath sabse pehle wale slot pe book karo",
+   "english_equiv": "Book Bruno's bath on Saturday at the earliest slot",
+   "normalized": "saturday Bruno bath earliest slot book",
+   "tok_raw": 19,
+   "tok_en": 10,
+   "tok_norm": 7,
+   "chars_raw": 60,
+   "chars_en": 50
+  },
+  {
+   "case": "S04",
+   "raw": "3 december ko 10 baje Coco ka haircut book karo",
+   "english_equiv": "Book Coco a haircut on 3 December at 10 am",
+   "normalized": "3 december 10 am Coco haircut book",
+   "tok_raw": 13,
+   "tok_en": 12,
+   "tok_norm": 8,
+   "chars_raw": 47,
+   "chars_en": 42
+  },
+  {
+   "case": "S06",
+   "raw": "Simba ka full grooming 7 december ko subah 9 baje book karo",
+   "english_equiv": "Book a full groom for Simba on 7 December at 9 am",
+   "normalized": "Simba full groom 7 december 9 am book",
+   "tok_raw": 18,
+   "tok_en": 15,
+   "tok_norm": 11,
+   "chars_raw": 59,
+   "chars_en": 49
+  },
+  {
+   "case": "B04",
+   "raw": "Rex ke liye kal 11 baje bath book karo",
+   "english_equiv": "Book a bath for Rex tomorrow at 11 am",
+   "normalized": "Rex for tomorrow 11 am bath book",
+   "tok_raw": 14,
+   "tok_en": 10,
+   "tok_norm": 9,
+   "chars_raw": 38,
+   "chars_en": 37
+  },
+  {
+   "case": "X02",
+   "raw": "BK-0002 cancel kar do",
+   "english_equiv": "Cancel BK-0002",
+   "normalized": "BK-0002 cancel",
+   "tok_raw": 7,
+   "tok_en": 5,
+   "tok_norm": 5,
+   "chars_raw": 21,
+   "chars_en": 14
+  },
+  {
+   "case": "F02",
+   "raw": "Bath ka kitna price hai?",
+   "english_equiv": "What is the price of a bath?",
+   "normalized": "Bath how much price",
+   "tok_raw": 8,
+   "tok_en": 8,
+   "tok_norm": 5,
+   "chars_raw": 24,
+   "chars_en": 28
+  },
+  {
+   "case": "V02",
+   "raw": "5 december ko kaunse slots free hain?",
+   "english_equiv": "Which slots are free on 5 December?",
+   "normalized": "5 december which slots free",
+   "tok_raw": 11,
+   "tok_en": 9,
+   "tok_norm": 5,
+   "chars_raw": 37,
+   "chars_en": 35
+  }
+ ]
+}

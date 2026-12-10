@@ -1,0 +1,120 @@
+{
+ "tokenizer": "tiktoken:cl100k_base",
+ "system_tokens": 697,
+ "runs": [
+  {
+   "budget": 3500,
+   "policy": "priority",
+   "tokens_before": 1169,
+   "tokens_after": 1169,
+   "fits": true,
+   "cut": [],
+   "user_message_intact": true,
+   "session_date_intact": true,
+   "pets_intact": true
+  },
+  {
+   "budget": 3500,
+   "policy": "oldest_first",
+   "tokens_before": 1169,
+   "tokens_after": 1169,
+   "fits": true,
+   "cut": [],
+   "user_message_intact": true,
+   "session_date_intact": true,
+   "pets_intact": true
+  },
+  {
+   "budget": 1500,
+   "policy": "priority",
+   "tokens_before": 1169,
+   "tokens_after": 977,
+   "fits": true,
+   "cut": [
+    "history_halved"
+   ],
+   "user_message_intact": true,
+   "session_date_intact": true,
+   "pets_intact": true
+  },
+  {
+   "budget": 1500,
+   "policy": "oldest_first",
+   "tokens_before": 1169,
+   "tokens_after": 1092,
+   "fits": true,
+   "cut": [
+    "oldest_276_chars"
+   ],
+   "user_message_intact": true,
+   "session_date_intact": false,
+   "pets_intact": false
+  },
+  {
+   "budget": 1000,
+   "policy": "priority",
+   "tokens_before": 1169,
+   "tokens_after": 745,
+   "fits": false,
+   "cut": [
+    "history_halved",
+    "history_halved",
+    "history_halved",
+    "history_halved",
+    "memory_top1",
+    "history_dropped",
+    "memory_dropped",
+    "normalized_hint_dropped"
+   ],
+   "user_message_intact": true,
+   "session_date_intact": true,
+   "pets_intact": true
+  },
+  {
+   "budget": 1000,
+   "policy": "oldest_first",
+   "tokens_before": 1169,
+   "tokens_after": 697,
+   "fits": false,
+   "cut": [
+    "oldest_2276_chars"
+   ],
+   "user_message_intact": false,
+   "session_date_intact": false,
+   "pets_intact": false
+  },
+  {
+   "budget": 800,
+   "policy": "priority",
+   "tokens_before": 1169,
+   "tokens_after": 745,
+   "fits": false,
+   "cut": [
+    "history_halved",
+    "history_halved",
+    "history_halved",
+    "history_halved",
+    "memory_top1",
+    "history_dropped",
+    "memory_dropped",
+    "normalized_hint_dropped"
+   ],
+   "user_message_intact": true,
+   "session_date_intact": true,
+   "pets_intact": true
+  },
+  {
+   "budget": 800,
+   "policy": "oldest_first",
+   "tokens_before": 1169,
+   "tokens_after": 697,
+   "fits": false,
+   "cut": [
+    "oldest_3076_chars"
+   ],
+   "user_message_intact": false,
+   "session_date_intact": false,
+   "pets_intact": false
+  }
+ ]
+}

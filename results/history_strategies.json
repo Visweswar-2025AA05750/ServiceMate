@@ -1,0 +1,62 @@
+{
+ "tokenizer": "tiktoken:cl100k_base",
+ "results": {
+  "window_k1": {
+   "mean_history_tokens": 39.4,
+   "max_history_tokens": 61,
+   "forgotten_at_end": [
+    "price 1400 (turn 2)",
+    "hours (turn 3)",
+    "Dec 3 slots (turn 4)",
+    "Misty booking (turn 8)",
+    "cancel BK-0001 (turn 13)"
+   ]
+  },
+  "window_k2": {
+   "mean_history_tokens": 75.1,
+   "max_history_tokens": 115,
+   "forgotten_at_end": [
+    "price 1400 (turn 2)",
+    "hours (turn 3)",
+    "Dec 3 slots (turn 4)",
+    "Misty booking (turn 8)"
+   ]
+  },
+  "window_k3": {
+   "mean_history_tokens": 109.7,
+   "max_history_tokens": 157,
+   "forgotten_at_end": [
+    "price 1400 (turn 2)",
+    "hours (turn 3)",
+    "Dec 3 slots (turn 4)",
+    "Misty booking (turn 8)"
+   ]
+  },
+  "window_k5": {
+   "mean_history_tokens": 173.6,
+   "max_history_tokens": 247,
+   "forgotten_at_end": [
+    "price 1400 (turn 2)",
+    "hours (turn 3)",
+    "Dec 3 slots (turn 4)",
+    "Misty booking (turn 8)"
+   ]
+  },
+  "full": {
+   "mean_history_tokens": 310.4,
+   "max_history_tokens": 552,
+   "forgotten_at_end": []
+  },
+  "state_only": {
+   "mean_history_tokens": 0.0,
+   "max_history_tokens": 0,
+   "forgotten_at_end": [
+    "price 1400 (turn 2)",
+    "hours (turn 3)",
+    "Dec 3 slots (turn 4)",
+    "Misty booking (turn 8)",
+    "cancel BK-0001 (turn 13)"
+   ]
+  }
+ }
+}
