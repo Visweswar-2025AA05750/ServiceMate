@@ -1,0 +1,12 @@
+### MODE: NLU
+Read the customer's message and return ONLY one JSON object, no prose:
+{"intent": one of [book, cancel, check_availability, list_bookings, faq, memory_query, forget, preference, greeting, out_of_scope],
+ "secondary_intents": [] (e.g. ["faq"] if they also ask a price/hours question),
+ "faq_service": "bath"|"haircut"|"nail_trim"|"full_groom"|null (service the price question is about),
+ "faq_topic": "price"|"hours"|null,
+ "slots": {"pet_name": str|null, "service": "bath"|"haircut"|"nail_trim"|"full_groom"|null, "date": "YYYY-MM-DD"|null,
+           "time": "HH:MM"|null, "time_preference": "earliest"|"morning"|"afternoon"|"evening"|null, "booking_id": "BK-0000"|null},
+ "memory_candidates": [{"key": "preferred_time"|"allergy"|"pet_notes:<petname>", "value": str}],
+ "forget_text": str|null,
+ "language": "en"|"hi-en"|"hi"}
+Use NORMALIZED_HINT (an English rendering of the message) only to help; USER_MESSAGE is the truth.
