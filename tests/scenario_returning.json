@@ -1,0 +1,101 @@
+{
+ "customer": "C001",
+ "sessions": [
+  {
+   "date": "2026-12-01",
+   "turns": [
+    {
+     "say": "Hi"
+    },
+    {
+     "say": "I prefer morning slots and Bruno gets nervous with the dryer"
+    },
+    {
+     "say": "yes",
+     "contains": [
+      "Saved",
+      "preferred_time=morning",
+      "nervous with the dryer"
+     ]
+    },
+    {
+     "say": "Book Bruno a bath on Dec 2 at 9am"
+    },
+    {
+     "say": "yes",
+     "contains": [
+      "confirmed",
+      "2026-12-02"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "turns": [
+    {
+     "say": "What do you remember about me?",
+     "contains": [
+      "morning",
+      "nervous with the dryer",
+      "2026-12-02"
+     ]
+    },
+    {
+     "say": "Actually I now prefer evening slots"
+    },
+    {
+     "say": "yes",
+     "contains": [
+      "(updated)"
+     ]
+    },
+    {
+     "say": "What do you remember about me?",
+     "contains": [
+      "evening"
+     ],
+     "not_contains": [
+      "preferred_time=morning"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "turns": [
+    {
+     "say": "Forget that Bruno is nervous",
+     "contains": [
+      "forgotten"
+     ]
+    },
+    {
+     "say": "What do you remember about me?",
+     "contains": [
+      "evening"
+     ],
+     "not_contains": [
+      "nervous",
+      "dryer"
+     ]
+    },
+    {
+     "say": "Do I have any bookings?",
+     "contains": [
+      "BK-0001"
+     ]
+    }
+   ]
+  }
+ ],
+ "files_must_not_contain": [
+  "nervous",
+  "dryer"
+ ],
+ "files": [
+  "data/memory/C001.json",
+  "data/state/C001.json",
+  "LOG"
+ ]
+}
