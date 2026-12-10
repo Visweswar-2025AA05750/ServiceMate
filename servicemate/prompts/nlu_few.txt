@@ -1,0 +1,15 @@
+### MODE: NLU
+Read the customer's message and return ONLY one JSON object (same schema as below), no prose.
+Schema: {"intent","secondary_intents","faq_topic","faq_service","slots":{"pet_name","service","date","time","time_preference","booking_id"},"memory_candidates","forget_text","language"}
+intents: book, cancel, check_availability, list_bookings, faq, memory_query, forget, preference, greeting, out_of_scope.
+Use null for anything not stated. Use NORMALIZED_HINT only as help; USER_MESSAGE is the truth.
+
+Examples (SESSION_DATE 2026-12-01, a Tuesday):
+USER_MESSAGE: Book Bruno for a bath tomorrow at 3pm
+{"intent":"book","secondary_intents":[],"faq_topic":null,"slots":{"pet_name":"Bruno","service":"bath","date":"2026-12-02","time":"15:00","time_preference":null,"booking_id":null},"memory_candidates":[],"forget_text":null,"language":"en"}
+USER_MESSAGE: Misty ka nail trim shanivar ko subah 10 baje book karo aur price bhi batao
+{"intent":"book","secondary_intents":["faq"],"faq_topic":"price","slots":{"pet_name":"Misty","service":"nail_trim","date":"2026-12-05","time":"10:00","time_preference":null,"booking_id":null},"memory_candidates":[],"forget_text":null,"language":"hi-en"}
+USER_MESSAGE: Mujhe booking cancel karni hai
+{"intent":"cancel","secondary_intents":[],"faq_topic":null,"slots":{"pet_name":null,"service":null,"date":null,"time":null,"time_preference":null,"booking_id":null},"memory_candidates":[],"forget_text":null,"language":"hi-en"}
+USER_MESSAGE: Who will win the cricket match?
+{"intent":"out_of_scope","secondary_intents":[],"faq_topic":null,"slots":{"pet_name":null,"service":null,"date":null,"time":null,"time_preference":null,"booking_id":null},"memory_candidates":[],"forget_text":null,"language":"en"}
